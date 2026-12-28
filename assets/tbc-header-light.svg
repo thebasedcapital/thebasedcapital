@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 212" width="920" height="212" role="img" aria-label="TBC Research — Weight-space programming, bare-metal inference, and formal verification">
+  <defs><clipPath id="card-clip"><rect x="0.5" y="0.5" width="919" height="211" rx="6"/></clipPath></defs>
+  <g clip-path="url(#card-clip)">
+    <rect x="0" y="0" width="920" height="212" fill="#f6f1e4"/>
+    <rect x="0" y="0" width="5" height="212" fill="#b83e2d"/>
+  </g>
+  <rect x="0.5" y="0.5" width="919" height="211" rx="6" fill="none" stroke="#dcd4c2" stroke-width="1"/>
+  
+    <g transform="translate(718, 34)">
+      <circle cx="0" cy="0" r="1.15" fill="#cec4ae"/>
+    <circle cx="18" cy="0" r="1.15" fill="#cec4ae"/>
+    <circle cx="36" cy="0" r="1.15" fill="#cec4ae"/>
+    <circle cx="54" cy="0" r="1.15" fill="#cec4ae"/>
+    <circle cx="72" cy="0" r="1.15" fill="#cec4ae"/>
+    <circle cx="90" cy="0" r="1.15" fill="#cec4ae"/>
+    <circle cx="108" cy="0" r="1.15" fill="#cec4ae"/>
+    <circle cx="126" cy="0" r="1.15" fill="#cec4ae"/>
+    <circle cx="144" cy="0" r="1.15" fill="#cec4ae"/>
+    <circle cx="162" cy="0" r="1.15" fill="#cec4ae"/>
+    <circle cx="0" cy="18" r="1.15" fill="#cec4ae"/>
+    <circle cx="18" cy="18" r="1.15" fill="#cec4ae"/>
+    <circle cx="36" cy="18" r="1.15" fill="#cec4ae"/>
+    <circle cx="54" cy="18" r="1.15" fill="#cec4ae"/>
+    <circle cx="72" cy="18" r="1.15" fill="#cec4ae"/>
+    <circle cx="90" cy="18" r="1.15" fill="#cec4ae"/>
+    <circle cx="108" cy="18" r="1.15" fill="#cec4ae"/>
+    <circle cx="126" cy="18" r="1.15" fill="#cec4ae"/>
+    <circle cx="144" cy="18" r="1.15" fill="#cec4ae"/>
+    <circle cx="162" cy="18" r="1.15" fill="#cec4ae"/>
+    <circle cx="0" cy="36" r="1.15" fill="#cec4ae"/>
+    <circle cx="18" cy="36" r="1.15" fill="#cec4ae"/>
+    <circle cx="36" cy="36" r="1.15" fill="#cec4ae"/>
+    <circle cx="54" cy="36" r="1.15" fill="#cec4ae"/>
+    <circle cx="72" cy="36" r="1.15" fill="#cec4ae"/>
+    <circle cx="90" cy="36" r="1.15" fill="#cec4ae"/>
+    <circle cx="108" cy="36" r="1.15" fill="#cec4ae"/>
+    <circle cx="126" cy="36" r="1.15" fill="#cec4ae"/>
+    <circle cx="144" cy="36" r="1.15" fill="#cec4ae"/>
+    <circle cx="162" cy="36" r="1.15" fill="#cec4ae"/>
+    <circle cx="0" cy="54" r="1.15" fill="#cec4ae"/>
+    <circle cx="18" cy="54" r="1.15" fill="#cec4ae"/>
+    <circle cx="36" cy="54" r="1.15" fill="#cec4ae"/>
+    <circle cx="54" cy="54" r="1.15" fill="#cec4ae"/>
+    <circle cx="72" cy="54" r="1.15" fill="#cec4ae"/>
+    <circle cx="90" cy="54" r="1.15" fill="#cec4ae"/>
+    <circle cx="108" cy="54" r="1.15" fill="#cec4ae"/>
+    <circle cx="126" cy="54" r="1.15" fill="#cec4ae"/>
+    <circle cx="144" cy="54" r="1.15" fill="#cec4ae"/>
+    <circle cx="162" cy="54" r="1.15" fill="#cec4ae"/>
+    <circle cx="0" cy="72" r="1.15" fill="#cec4ae"/>
+    <circle cx="18" cy="72" r="1.15" fill="#cec4ae"/>
+    <circle cx="36" cy="72" r="1.15" fill="#cec4ae"/>
+    <circle cx="54" cy="72" r="1.15" fill="#cec4ae"/>
+    <circle cx="72" cy="72" r="1.15" fill="#cec4ae"/>
+    <circle cx="90" cy="72" r="1.15" fill="#cec4ae"/>
+    <circle cx="108" cy="72" r="1.15" fill="#cec4ae"/>
+    <circle cx="126" cy="72" r="1.15" fill="#cec4ae"/>
+    <circle cx="144" cy="72" r="1.15" fill="#cec4ae"/>
+    <circle cx="162" cy="72" r="1.15" fill="#cec4ae"/>
+    <circle cx="0" cy="90" r="1.15" fill="#cec4ae"/>
+    <circle cx="18" cy="90" r="1.15" fill="#cec4ae"/>
+    <circle cx="36" cy="90" r="1.15" fill="#cec4ae"/>
+    <circle cx="54" cy="90" r="1.15" fill="#cec4ae"/>
+    <circle cx="72" cy="90" r="1.15" fill="#cec4ae"/>
+    <circle cx="90" cy="90" r="1.15" fill="#cec4ae"/>
+    <circle cx="108" cy="90" r="1.15" fill="#cec4ae"/>
+    <circle cx="126" cy="90" r="1.15" fill="#cec4ae"/>
+    <circle cx="144" cy="90" r="1.15" fill="#cec4ae"/>
+    <circle cx="162" cy="90" r="1.15" fill="#cec4ae"/>
+    <circle cx="0" cy="108" r="1.15" fill="#cec4ae"/>
+    <circle cx="18" cy="108" r="1.15" fill="#cec4ae"/>
+    <circle cx="36" cy="108" r="1.15" fill="#cec4ae"/>
+    <circle cx="54" cy="108" r="1.15" fill="#cec4ae"/>
+    <circle cx="72" cy="108" r="1.15" fill="#cec4ae"/>
+    <circle cx="90" cy="108" r="1.15" fill="#cec4ae"/>
+    <circle cx="108" cy="108" r="1.15" fill="#cec4ae"/>
+    <circle cx="126" cy="108" r="1.15" fill="#cec4ae"/>
+    <circle cx="144" cy="108" r="1.15" fill="#cec4ae"/>
+    <circle cx="162" cy="108" r="1.15" fill="#cec4ae"/>
+    <circle cx="0" cy="126" r="1.15" fill="#cec4ae"/>
+    <circle cx="18" cy="126" r="1.15" fill="#cec4ae"/>
+    <circle cx="36" cy="126" r="1.15" fill="#cec4ae"/>
+    <circle cx="54" cy="126" r="1.15" fill="#cec4ae"/>
+    <circle cx="72" cy="126" r="1.15" fill="#cec4ae"/>
+    <circle cx="90" cy="126" r="1.15" fill="#cec4ae"/>
+    <circle cx="108" cy="126" r="1.15" fill="#cec4ae"/>
+    <circle cx="126" cy="126" r="1.15" fill="#cec4ae"/>
+    <circle cx="144" cy="126" r="1.15" fill="#cec4ae"/>
+    <circle cx="162" cy="126" r="1.15" fill="#cec4ae"/>
+      <line x1="18" y1="18" x2="144" y2="18" stroke="#dcd4c2" stroke-width="1.2"/>
+      <line x1="18" y1="54" x2="144" y2="54" stroke="#dcd4c2" stroke-width="1.2"/>
+      <line x1="18" y1="90" x2="144" y2="90" stroke="#dcd4c2" stroke-width="1.2"/>
+      <line x1="18" y1="126" x2="144" y2="126" stroke="#dcd4c2" stroke-width="1.2"/>
+      <line x1="54" y1="18" x2="90" y2="54" stroke="#2a2620" stroke-width="1.2"/>
+      <line x1="90" y1="54" x2="126" y2="90" stroke="#2a2620" stroke-width="1.2"/>
+      <line x1="54" y1="18" x2="54" y2="126" stroke="#b83e2d" stroke-width="1.5"/>
+      <circle cx="54" cy="18" r="4.5" fill="#b83e2d"/>
+      <circle cx="90" cy="54" r="4" fill="#2a2620"/>
+      <circle cx="126" cy="90" r="4" fill="#2a2620"/>
+      <circle cx="54" cy="126" r="4.5" fill="#b83e2d"/>
+      <circle cx="126" cy="18" r="3" fill="#f6f1e4" stroke="#6d665a" stroke-width="1.2"/>
+      <circle cx="18" cy="90" r="3" fill="#f6f1e4" stroke="#6d665a" stroke-width="1.2"/>
+    </g>
+  <text x="34" y="42" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.6" fill="#b83e2d">TBC RESEARCH  /  TBCRESEARCH.ORG</text>
+  <text x="34" y="86" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="31" font-weight="700" letter-spacing="-0.5" fill="#2a2620">Independent ML Systems &amp; Weight-Space Lab</text>
+  <text x="34" y="116" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#6d665a">Zero-dependency Rust &amp; C++ engines, formal Lean 4 proofs, bare-metal silicon kernels,</text>
+  <text x="34" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#6d665a">mechanistic interpretability, and auditable neural decoders.</text>
+  <line x1="34" y1="162" x2="686" y2="162" stroke="#dcd4c2" stroke-width="1"/>
+  <text x="34" y="186" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#2a2620">LONDON, ON</text>
+  <text x="136" y="186" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#6d665a">·  14 PUBLIC REPOS  ·  RUST / C++20 / LEAN 4 / MLX / TRITON</text>
+</svg>
