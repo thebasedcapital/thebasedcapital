@@ -1,45 +1,72 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/tbc-header-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/tbc-header-light.svg">
-  <img alt="TBC Research — Independent ML Systems & Weight-Space Lab" src="assets/tbc-header-light.svg" width="100%">
-</picture>
+<a href="https://tbcresearch.org">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/thebasedcapital/thebasedcapital/main/assets/tbc-header-dark-v2.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/thebasedcapital/thebasedcapital/main/assets/tbc-header-light-v2.svg" />
+    <img alt="TBC Research — Weight-space programming, bare-metal silicon, formal Lean 4 proofs, and neural decoders" src="https://raw.githubusercontent.com/thebasedcapital/thebasedcapital/main/assets/tbc-header-light-v2.svg" width="100%" />
+  </picture>
+</a>
 
-<br>
+<p>
+  <strong><a href="https://tbcresearch.org">tbcresearch.org</a></strong>
+  &nbsp;&middot;&nbsp;
+  <a href="https://tbcresearch.org/atlas/">Sparse Weight Atlas</a>
+  &nbsp;&middot;&nbsp;
+  <a href="https://github.com/thebasedcapital?tab=repositories">All 16 Repositories</a>
+</p>
 
-**Site:** [tbcresearch.org](https://tbcresearch.org) · **Interactive Atlas:** [tbcresearch.org/atlas](https://tbcresearch.org/atlas/)
+### Selected Work
 
----
+<p>
+  <a href="https://github.com/thebasedcapital/ane-infer"><code>ane-infer</code></a> <sup>&#9733;39</sup> &mdash; Apple Neural Engine LLM inference via reverse-engineered private APIs + Metal (<code>32 tok/s</code>, <code>3.6 TFLOPS</code>) &middot; <a href="https://tbcresearch.org/research/ane-infer/">Note</a><br />
+  <a href="https://github.com/thebasedcapital/nightcrawler"><code>nightcrawler</code></a> <sup>&#9733;18</sup> &mdash; Autonomous overnight research loop for Claude Code with episodic execution &amp; paper synthesis &middot; <a href="https://tbcresearch.org/research/nightcrawler/">Note</a><br />
+  <a href="https://github.com/thebasedcapital/brainbox"><code>brainbox</code></a> <sup>&#9733;15</sup> &mdash; Local Hebbian procedural memory for coding agents that recalls file/tool co-occurrence before search &middot; <a href="https://tbcresearch.org/research/brainbox/">Note</a><br />
+  <a href="https://github.com/thebasedcapital/neural-decompile"><code>neural-decompile</code></a> <sup>&#9733;3</sup> &mdash; Self-stabilizing human intracortical BCI decoders (FALCON H1) compiled to streaming Rust (<code>~11 &micro;s/bin</code>) &middot; <a href="https://tbcresearch.org/research/neural-decompile/">Note</a><br />
+  <a href="https://github.com/thebasedcapital/m32-lean4-pure-kernel"><code>m32-lean4-pure-kernel</code></a> &mdash; Pure-kernel formal primality proof of <code>M_32 = 2^756839 - 1</code> (<code>227,832</code> digits) in Lean 4.37.1 (<code>zero sorry</code>, <code>zero native_decide</code>)
+</p>
 
-### Weight-Space Programming & Formal Verification
+### Research Catalogue
 
-| Repository | Summary | Write-up |
-| :--- | :--- | :--- |
-| [**crystal**](https://github.com/thebasedcapital/crystal) | Zero-dependency pure-Rust GGUF weight engine: streaming quantizer, Klartag 0%-overhead rotator, deterministic zero-SGD SwiGLU rule splicer, bit-exact `.cpatch` diffs, and 25 Lean 4.37.1 theorems. | [tbcresearch.org](https://tbcresearch.org) |
-| [**theseus**](https://github.com/thebasedcapital/theseus) | Checkpoint optionality & surgery-reserve diagnostics (Rust scanner + append-only evidence ledger) with streaming IBP dead-neuron bounds and SwiGLU splice headroom telemetry. | [Research note](https://tbcresearch.org/research/theseus/) |
-| [**counterpoint**](https://github.com/thebasedcapital/counterpoint) | 0 fixed layers, 1 shared Continuous-ODE Neural VM: per-token dynamic routing (`DeltaNet`, `MQA`, `SwiGLU`, `COMMIT`, `WSP` firmware), `97.3 MB` INT4 on Apple M4 (`101–187 tok/s`), `1,024 B/tok` KV. | [Paper](https://github.com/thebasedcapital/counterpoint/blob/main/paper/PAPER.md) |
+<details>
+<summary><b>01 / Weight-Space Programming &amp; Formal Verification</b> &nbsp;&mdash;&nbsp; 4 repos &middot; Lean 4.37.1, GGUF surgery, Neural VM</summary>
 
-### Mechanistic Interpretability & Neural Decoders
+- [**crystal**](https://github.com/thebasedcapital/crystal) — Zero-dependency pure-Rust GGUF weight engine: streaming quantizer, Klartag 0%-overhead rotator, zero-SGD SwiGLU rule splicer, bit-exact `.cpatch` diffs, and `25` Lean 4.37.1 theorems · [tbcresearch.org](https://tbcresearch.org)
+- [**m32-lean4-pure-kernel**](https://github.com/thebasedcapital/m32-lean4-pure-kernel) — Pure-kernel formal primality proof of `M_32 = 2^756839 - 1` (`227,832` digits) in Lean 4.37.1 — `zero Mathlib`, `zero sorry`, `zero native_decide`
+- [**counterpoint**](https://github.com/thebasedcapital/counterpoint) <sup>★1</sup> — `0` fixed layers, `1` shared Continuous-ODE Neural VM: per-token dynamic routing, `97.3 MB` INT4 on Apple M4 (`101–187 tok/s`), `1,024 B/tok` KV · [Paper](https://github.com/thebasedcapital/counterpoint/blob/main/paper/PAPER.md)
+- [**theseus**](https://github.com/thebasedcapital/theseus) — Checkpoint optionality & surgery-reserve diagnostics (Rust scanner + append-only evidence ledger) with streaming IBP dead-neuron bounds · [Research note](https://tbcresearch.org/research/theseus/)
 
-| Repository | Summary | Write-up |
-| :--- | :--- | :--- |
-| [**sparse-weight-atlas**](https://github.com/thebasedcapital/sparse-weight-atlas) | All 393,216 nonzero MLP weights of OpenAI's `csp_yolo1` explained by executable Python rules found without an LLM (`17.3%` vs `15.0%` LLM baseline; `40.5%` on high-impact weights), plus `wsp-compiler` adapter. | [Atlas](https://tbcresearch.org/atlas/) · [Note](https://tbcresearch.org/research/sparse-weight-atlas/) |
-| [**neural-decompile**](https://github.com/thebasedcapital/neural-decompile) | Self-stabilizing human intracortical BCI decoders (FALCON H1) compiled to streaming Rust (`1.04e-17` parity, `~11 µs/bin`), certified RNN extraction, and exact `{-1, 0, +1}` Moore-FSM splicing. | [Research note](https://tbcresearch.org/research/neural-decompile/) |
+</details>
 
-### Bare-Metal Inference & Hardware Kernels
+<details>
+<summary><b>02 / Mechanistic Interpretability &amp; Neural Decoders</b> &nbsp;&mdash;&nbsp; 2 repos &middot; Sparse Weight Atlas, intracortical BCI <sub>(&#9733;3)</sub></summary>
 
-| Repository | Summary | Write-up |
-| :--- | :--- | :--- |
-| [**ane-infer**](https://github.com/thebasedcapital/ane-infer) | Apple Neural Engine (ANE) LLM inference engine via reverse-engineered private APIs + Metal GPU shaders (`32 tok/s`, `3.6 TFLOPS` fused ANE mega-kernels). | [Research note](https://tbcresearch.org/research/ane-infer/) |
-| [**ane-synth**](https://github.com/thebasedcapital/ane-synth) | Real-time neural synthesizer on Apple Neural Engine bypassing CoreML (`157 µs` latency, `79×` real-time). | [Research note](https://tbcresearch.org/research/ane-synth/) |
-| [**latticemk**](https://github.com/thebasedcapital/latticemk) | Batch-1 INT4 decode megakernel on a 2018 Quadro RTX 4000 (`1.64×` over `llama.cpp` `Q4_0` on Qwen3-0.6B), with every dead end documented. | [Research note](https://tbcresearch.org/research/latticemk/) |
-| [**ssd-apple-silicon**](https://github.com/thebasedcapital/ssd-apple-silicon) | Speculative Speculative Decoding on Apple Silicon M4: empirical roofline analysis of the `66.9 tok/s` MLX ceiling. | [Research note](https://tbcresearch.org/research/ssd-apple-silicon/) |
-| [**morph-hrr**](https://github.com/thebasedcapital/morph-hrr) | Compositional HRR morpheme tokenizer for Apple MLX using circular-convolution prefix, root, and suffix bindings. | [Research note](https://tbcresearch.org/research/morph-hrr/) |
+- [**sparse-weight-atlas**](https://github.com/thebasedcapital/sparse-weight-atlas) — All `393,216` nonzero MLP weights of OpenAI's `csp_yolo1` explained by executable Python rules found without an LLM (`17.3%` vs `15.0%` LLM baseline; `40.5%` on high-impact weights) · [Interactive Atlas](https://tbcresearch.org/atlas/) · [Note](https://tbcresearch.org/research/sparse-weight-atlas/)
+- [**neural-decompile**](https://github.com/thebasedcapital/neural-decompile) <sup>★3</sup> — Self-stabilizing human intracortical BCI decoders (FALCON H1) compiled to streaming Rust (`1.04e-17` parity, `~11 µs/bin`), certified RNN extraction, and exact `{-1, 0, +1}` Moore-FSM splicing · [Research note](https://tbcresearch.org/research/neural-decompile/)
 
-### Agent Systems, Compression & Standalone Studies
+</details>
 
-| Repository | Summary | Write-up |
-| :--- | :--- | :--- |
-| [**nightcrawler**](https://github.com/thebasedcapital/nightcrawler) | Autonomous overnight research loop for Claude Code: episodic execution, arXiv + Semantic Scholar monitoring, and structured handoffs. | [Research note](https://tbcresearch.org/research/nightcrawler/) |
-| [**brainbox**](https://github.com/thebasedcapital/brainbox) | Local Hebbian procedural memory for coding agents that learns file/tool/fix co-occurrence before search. | [Research note](https://tbcresearch.org/research/brainbox/) |
-| [**halo**](https://github.com/thebasedcapital/halo) | Zero-dependency pure-integer C++20 lossless archive and AI model-weight vault (GGUF, Safetensors, FASTQ). | [Research note](https://tbcresearch.org/research/halo/) |
-| [**experiments**](https://github.com/thebasedcapital/experiments) | Standalone ML systems, quantization, and inference experiments from TBC Research. | [tbcresearch.org](https://tbcresearch.org) |
+<details>
+<summary><b>03 / Bare-Metal Silicon &amp; Hardware Kernels</b> &nbsp;&mdash;&nbsp; 5 repos &middot; Apple Neural Engine, MLX, CUDA <sub>(&#9733;53)</sub></summary>
+
+- [**ane-infer**](https://github.com/thebasedcapital/ane-infer) <sup>★39</sup> — Apple Neural Engine LLM inference engine via reverse-engineered private APIs + Metal GPU shaders (`32 tok/s`, `3.6 TFLOPS` fused ANE mega-kernels) · [Research note](https://tbcresearch.org/research/ane-infer/)
+- [**ane-synth**](https://github.com/thebasedcapital/ane-synth) <sup>★10</sup> — Real-time neural synthesizer on Apple Neural Engine bypassing CoreML (`157 µs` latency, `79×` real-time) · [Research note](https://tbcresearch.org/research/ane-synth/)
+- [**ssd-apple-silicon**](https://github.com/thebasedcapital/ssd-apple-silicon) <sup>★3</sup> — Speculative Speculative Decoding on Apple Silicon M4: empirical roofline analysis of the `66.9 tok/s` MLX ceiling · [Research note](https://tbcresearch.org/research/ssd-apple-silicon/)
+- [**latticemk**](https://github.com/thebasedcapital/latticemk) — Batch-1 INT4 decode megakernel on a 2018 Quadro RTX 4000 (`1.64×` over `llama.cpp` `Q4_0` on Qwen3-0.6B), with every dead end documented · [Research note](https://tbcresearch.org/research/latticemk/)
+- [**morph-hrr**](https://github.com/thebasedcapital/morph-hrr) <sup>★1</sup> — Compositional HRR morpheme tokenizer for Apple MLX using circular-convolution prefix, root, and suffix bindings · [Research note](https://tbcresearch.org/research/morph-hrr/)
+
+</details>
+
+<details>
+<summary><b>04 / Autonomous Agents &amp; Lossless Vaults</b> &nbsp;&mdash;&nbsp; 4 repos &middot; overnight loops, Hebbian memory, C++20 archive <sub>(&#9733;34)</sub></summary>
+
+- [**nightcrawler**](https://github.com/thebasedcapital/nightcrawler) <sup>★18</sup> — Autonomous overnight research loop for Claude Code: episodic execution, arXiv + Semantic Scholar monitoring, and structured handoffs · [Research note](https://tbcresearch.org/research/nightcrawler/)
+- [**brainbox**](https://github.com/thebasedcapital/brainbox) <sup>★15</sup> — Local Hebbian procedural memory for coding agents that learns file, tool, and fix co-occurrence before search · [Research note](https://tbcresearch.org/research/brainbox/)
+- [**halo**](https://github.com/thebasedcapital/halo) <sup>★1</sup> — Zero-dependency pure-integer C++20 lossless archive and AI model-weight vault (GGUF, Safetensors, FASTQ) · [Research note](https://tbcresearch.org/research/halo/)
+- [**experiments**](https://github.com/thebasedcapital/experiments) — Standalone ML systems, quantization, and inference experiments from TBC Research · [tbcresearch.org](https://tbcresearch.org)
+
+</details>
+
+<br />
+
+<p>
+  <sub>TBC Research &middot; London, ON &middot; Open code, reproducible benchmarks &amp; negative results &middot; <a href="https://tbcresearch.org">tbcresearch.org</a></sub>
+</p>

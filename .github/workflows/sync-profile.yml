@@ -1,0 +1,43 @@
+name: Sync TBC Profile Telemetry
+
+on:
+  schedule:
+    - cron: "23 */12 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/render_headers.mjs"
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Query live public repo & star counts and regenerate SVGs
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          DATA=$(gh api 'users/thebasedcapital/repos?type=public&per_page=100')
+          export TBC_PUBLIC_REPOS=$(echo "$DATA" | jq 'length')
+          export TBC_TOTAL_STARS=$(echo "$DATA" | jq '[.[].stargazers_count] | add // 0')
+          node scripts/render_headers.mjs
+
+      - name: Commit only on material SVG diff
+        run: |
+          if [ -n "$(git status --porcelain assets/)" ]; then
+            git config user.name "tbc-telemetry[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add assets/
+            git commit -m "chore(profile): sync live repo and star counts [skip ci]"
+            git push
+          else
+            echo "Counts unchanged; skipping commit."
+          fi
