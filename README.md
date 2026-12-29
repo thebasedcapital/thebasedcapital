@@ -68,5 +68,5 @@
 <br />
 
 <p>
-  <sub>TBC Research &middot; London, ON &middot; Open code, reproducible benchmarks &amp; negative results &middot; <a href="https://tbcresearch.org">tbcresearch.org</a></sub>
+  <sub>TBC Research &middot; Ontario &middot; Open code, reproducible benchmarks &amp; negative results &middot; <a href="https://tbcresearch.org">tbcresearch.org</a></sub>
 </p>
