@@ -37,10 +37,12 @@
 </details>
 
 <details>
-<summary><b>02 / Mechanistic Interpretability &amp; Neural Decoders</b> &nbsp;&middot;&nbsp; 2 repos &middot; Weight transparency, brain interfaces <sub>(&#9733;3)</sub></summary>
+<summary><b>02 / Mechanistic Interpretability &amp; Neural Decoders</b> &nbsp;&middot;&nbsp; 4 repos &middot; Weight transparency, brain interfaces, cortical silicon <sub>(&#9733;3)</sub></summary>
 
 - [**sparse-weight-atlas**](https://github.com/thebasedcapital/sparse-weight-atlas): Every active weight of a weight-sparse transformer explained by readable Python rules, discovered without an LLM · [Interactive Atlas](https://tbcresearch.org/atlas/) · [Note](https://tbcresearch.org/research/sparse-weight-atlas/)
 - [**neural-decompile**](https://github.com/thebasedcapital/neural-decompile) <sup>★3</sup>: Self-stabilizing human brain-computer interface decoders compiled to fast, auditable Rust, with certified circuit extraction and repair · [Research note](https://tbcresearch.org/research/neural-decompile/)
+- [**bci-ternary-silicon**](https://github.com/thebasedcapital/bci-ternary-silicon): Multiplier-free ternary GRU cortical decoder in Sky130HD silicon, verified from Lean 4 proofs to GDSII with 264-byte atomic updates across 2.9 years of neural drift · [Signoff](https://github.com/thebasedcapital/bci-ternary-silicon#verified-results)
+- [**human-bci-bench**](https://github.com/thebasedcapital/human-bci-bench): Chronological clinical benchmarks on real human motor-cortex recordings (`DANDI:000950` and `DANDI:000954`) with physical anti-cheat verifiers and a 23.3 µs/bin streaming Rust runtime · [Leaderboards](https://github.com/thebasedcapital/human-bci-bench#task-02-causal-human-prosthetic-dandi000954)
 
 </details>
 
